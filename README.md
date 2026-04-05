@@ -1,12 +1,47 @@
-- 👋 Hi, I’m @noy-daya
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+# Hi, I'm Noy Daya 👋
 
-<!---
-noy-daya/noy-daya is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+💻 Software Engineer with 5+ years of experience building and modernizing enterprise-scale systems and large-scale data infrastructures.
+
+I specialize in **Java (Spring Boot), .NET, SQL, and backend development**, with a strong focus on **scalable architectures, system integration, and enterprise systems**.  
+Experienced in transforming legacy systems into modern high-performance solutions and developing full end-to-end applications.
+
+🎓 B.Sc. in Computer Science  
+🚀 Passionate about backend engineering, system design, and building reliable software.
+
+---
+
+## 🛠 Tech Stack
+
+**Backend**
+- Java (Spring Boot)
+- .NET / C#
+- REST APIs
+- Microservices
+- Spring Data JPA
+- Prisma ORM
+
+**Frontend**
+- React
+- Tailwind CSS
+- MUI
+- HTML5 / CSS3
+
+**Databases**
+- SQL Server
+- PostgreSQL
+- MySQL
+- Firebase
+
+**Tools**
+- Docker
+- Git
+- GitHub
+
+---
+
+## 📫 Contact Me
+
+📧 noy.d.daya@gmail.com  
+
+---
+
