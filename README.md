@@ -1,8 +1,8 @@
  <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:6D28D9&height=190&section=header&text=Noy%20Daya&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:70134B,50:742D80,100:672D78&height=190&section=header&text=Noy%20Daya&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Software+Engineer;Backend+%26+Full-Stack+Development;Enterprise+Systems+%26+Integration;Java+%7C+Spring+Boot+%7C+.NET" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=9B44AD&center=true&vCenter=true&width=650&lines=Software+Engineer;Backend+%26+Full-Stack+Development;Enterprise+Systems+%26+Integration;Java+%7C+Spring+Boot+%7C+.NET" />
 
 </div>
 
@@ -92,4 +92,4 @@ Currently applying modern full-stack technologies through independent projects u
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,50:1D4ED8,100:0F172A&height=100&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:672D78,50:742D80,100:70134B&height=100&section=footer" />
